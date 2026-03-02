@@ -1,0 +1,1200 @@
+fileFormatVersion: 2
+guid: 48707ebcc52076244a07fdbd9fcadfa9
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  textureAssetName: 
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: Skeleton with Big Sword_Frame_0
+    originalName: 
+    pivot: {x: 0.79629636, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 238
+      y: 92
+      width: 54
+      height: 49
+    spriteID: 5da8dd2e6b392bf4ab7a79b4788a973f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 237, y: 92}
+  - name: Skeleton with Big Sword_Frame_1
+    originalName: 
+    pivot: {x: 0.76363635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 300
+      y: 92
+      width: 55
+      height: 44
+    spriteID: fc4a5af1d9fd6484ab92104114769a88
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 298, y: 92}
+  - name: Skeleton with Big Sword_Frame_2
+    originalName: 
+    pivot: {x: 0.7368421, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 363
+      y: 92
+      width: 57
+      height: 26
+    spriteID: c12520445bd487947a40b94f4425bd9e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 361, y: 92}
+  - name: Skeleton with Big Sword_Frame_3
+    originalName: 
+    pivot: {x: 0.64615387, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 442
+      y: 72
+      width: 65
+      height: 9
+    spriteID: b12dbdb45c0b88543aececa69b31df1c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 440, y: 72}
+  - name: Skeleton with Big Sword_Frame_4
+    originalName: 
+    pivot: {x: 0.84313726, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 347
+      width: 51
+      height: 59
+    spriteID: 4bcfe6aef3b75984ca64d9bf74de53f7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 3, y: 347}
+  - name: Skeleton with Big Sword_Frame_5
+    originalName: 
+    pivot: {x: 0.84313726, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 414
+      width: 51
+      height: 59
+    spriteID: 4d58620bb549ec747aff3bf0e732cd1d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 3, y: 414}
+  - name: Skeleton with Big Sword_Frame_6
+    originalName: 
+    pivot: {x: 0.84313726, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 65
+      y: 92
+      width: 51
+      height: 59
+    spriteID: 5bfa289983d0d7347b57348263e781df
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 64, y: 92}
+  - name: Skeleton with Big Sword_Frame_7
+    originalName: 
+    pivot: {x: 0.86274517, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 442
+      y: 4
+      width: 51
+      height: 60
+    spriteID: 7520426d85cb46e42ad07714d07e6cb3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 442, y: 4}
+  - name: Skeleton with Big Sword_Frame_8
+    originalName: 
+    pivot: {x: 0.7818182, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 306
+      y: 4
+      width: 55
+      height: 60
+    spriteID: 7a359e07c2bb53b4a8b8b6eff97b91e0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 305, y: 4}
+  - name: Skeleton with Big Sword_Frame_9
+    originalName: 
+    pivot: {x: 0.84313726, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 279
+      width: 51
+      height: 60
+    spriteID: 0bd1f1539efe4b645b66c1e2fe0be0f4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 3, y: 279}
+  - name: Skeleton with Big Sword_Frame_10
+    originalName: 
+    pivot: {x: 0.81999993, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 65
+      y: 427
+      width: 50
+      height: 58
+    spriteID: 9ef02cbbc88bbce4388cf64203ea4a51
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 62, y: 427}
+  - name: Skeleton with Big Sword_Frame_11
+    originalName: 
+    pivot: {x: 0.82978725, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 182
+      y: 293
+      width: 47
+      height: 60
+    spriteID: 1fdc8d36d131ae6469401f994c95d927
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 177, y: 293}
+  - name: Skeleton with Big Sword_Frame_12
+    originalName: 
+    pivot: {x: 0.84090906, y: -0.07272728}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 238
+      y: 221
+      width: 44
+      height: 55
+    spriteID: edce6a811ead53f4087e2e8590318e65
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 231, y: 217}
+  - name: Skeleton with Big Sword_Frame_13
+    originalName: 
+    pivot: {x: 0.82978725, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 182
+      y: 427
+      width: 47
+      height: 59
+    spriteID: 10bb51bc0c7adfc42a2673e1b93f59ee
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 177, y: 427}
+  - name: Skeleton with Big Sword_Frame_14
+    originalName: 
+    pivot: {x: 0.81999993, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 124
+      y: 292
+      width: 50
+      height: 57
+    spriteID: 4f1bdfc39f74ca044b89eaad3a5f7c3b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 121, y: 292}
+  - name: Skeleton with Big Sword_Frame_15
+    originalName: 
+    pivot: {x: 0.8163265, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 124
+      y: 158
+      width: 49
+      height: 59
+    spriteID: d8cd4c11dfb065443bd8f5fec0c84094
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 120, y: 158}
+  - name: Skeleton with Big Sword_Frame_16
+    originalName: 
+    pivot: {x: 0.8163265, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 124
+      y: 225
+      width: 49
+      height: 59
+    spriteID: d45287134e319de4db21f122c735577e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 120, y: 225}
+  - name: Skeleton with Big Sword_Frame_17
+    originalName: 
+    pivot: {x: 0.81999993, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 65
+      y: 159
+      width: 50
+      height: 60
+    spriteID: 6ecc3155fc4eb0247a07ba514e896055
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 62, y: 159}
+  - name: Skeleton with Big Sword_Frame_18
+    originalName: 
+    pivot: {x: 0.83333325, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 182
+      y: 92
+      width: 48
+      height: 59
+    spriteID: 52b956c4d1ccc684985c381981442bdc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 178, y: 92}
+  - name: Skeleton with Big Sword_Frame_19
+    originalName: 
+    pivot: {x: 0.83673465, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 65
+      y: 359
+      width: 49
+      height: 60
+    spriteID: f36bb153d4103754db8db7bb3cf83324
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 62, y: 359}
+  - name: Skeleton with Big Sword_Frame_20
+    originalName: 
+    pivot: {x: 0.81999993, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 124
+      y: 357
+      width: 50
+      height: 57
+    spriteID: 93c26975437504442a512a79a1c26d0c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 121, y: 357}
+  - name: Skeleton with Big Sword_Frame_21
+    originalName: 
+    pivot: {x: 0.8235294, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 65
+      y: 227
+      width: 51
+      height: 58
+    spriteID: 608813c815179224fb4f0f8029d8ab23
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 63, y: 227}
+  - name: Skeleton with Big Sword_Frame_22
+    originalName: 
+    pivot: {x: 0.81999993, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 124
+      y: 92
+      width: 50
+      height: 58
+    spriteID: b7d45c6e6103a3a4884ff78a8ff259e0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 121, y: 92}
+  - name: Skeleton with Big Sword_Frame_23
+    originalName: 
+    pivot: {x: 0.83333325, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 182
+      y: 159
+      width: 48
+      height: 59
+    spriteID: 6471940c1ec8f844aa4c390b3c3aa0ec
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 178, y: 159}
+  - name: Skeleton with Big Sword_Frame_24
+    originalName: 
+    pivot: {x: 0.12500004, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 182
+      y: 361
+      width: 48
+      height: 58
+    spriteID: 49409b378f6c81c48b61fa1bd98a98f0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 144, y: 361}
+  - name: Skeleton with Big Sword_Frame_25
+    originalName: 
+    pivot: {x: 0.089552276, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 153
+      y: 4
+      width: 67
+      height: 56
+    spriteID: c016ee32d37361942abb68ff617bacad
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 115, y: 4}
+  - name: Skeleton with Big Sword_Frame_26
+    originalName: 
+    pivot: {x: 0.10169495, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 86
+      y: 4
+      width: 59
+      height: 64
+    spriteID: 0ada1f678cf432e499c90db375c622a5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 48, y: 4}
+  - name: Skeleton with Big Sword_Frame_27
+    originalName: 
+    pivot: {x: 0.6153846, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 196
+      width: 52
+      height: 75
+    spriteID: f927620bfbef17249bde45e4f559cd7c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -8, y: 196}
+  - name: Skeleton with Big Sword_Frame_28
+    originalName: 
+    pivot: {x: 0.7804877, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 238
+      y: 284
+      width: 41
+      height: 54
+    spriteID: 4d8ccac03b0b06240b670553f96ba24f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 226, y: 284}
+  - name: Skeleton with Big Sword_Frame_29
+    originalName: 
+    pivot: {x: 0.7804877, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 238
+      y: 149
+      width: 41
+      height: 64
+    spriteID: e11c7518a9a065c4587a7fd488aea744
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 226, y: 149}
+  - name: Skeleton with Big Sword_Frame_30
+    originalName: 
+    pivot: {x: 0.83333325, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 182
+      y: 226
+      width: 48
+      height: 59
+    spriteID: a00d538af2c607c4897de5d03d3ac1c3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 178, y: 226}
+  - name: Skeleton with Big Sword_Frame_31
+    originalName: 
+    pivot: {x: 0.8163265, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 124
+      y: 422
+      width: 49
+      height: 58
+    spriteID: f6b2f119b795ee54f927e4316d8a6999
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 120, y: 422}
+  - name: Skeleton with Big Sword_Frame_32
+    originalName: 
+    pivot: {x: 0.8039216, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 65
+      y: 293
+      width: 51
+      height: 58
+    spriteID: d0f5bde27917a2e4ab965774148bc8fc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 62, y: 293}
+  - name: Skeleton with Big Sword_Frame_33
+    originalName: 
+    pivot: {x: 0.8113208, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 92
+      width: 53
+      height: 96
+    spriteID: eb185e51286ea8e40a52c449ac48c8c7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 3, y: 92}
+  - name: Skeleton with Big Sword_Frame_34
+    originalName: 
+    pivot: {x: 0.094594575, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 74
+      height: 80
+    spriteID: 2f5f6ede6100bd7479107899e1a74a73
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -33, y: 4}
+  - name: Skeleton with Big Sword_Frame_35
+    originalName: 
+    pivot: {x: 0.17142856, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 228
+      y: 4
+      width: 70
+      height: 48
+    spriteID: 165b9095727e7b547b060e2117e56e12
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 196, y: 4}
+  - name: Skeleton with Big Sword_Frame_36
+    originalName: 
+    pivot: {x: 0.18461537, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 369
+      y: 4
+      width: 65
+      height: 48
+    spriteID: 9274a606a2f8d8c4aa28102190ccceaa
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 337, y: 4}
+  - name: Skeleton with Big Sword_Frame_37
+    originalName: 
+    pivot: {x: 0.23255818, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 238
+      y: 346
+      width: 43
+      height: 51
+    spriteID: 4ea1075a5401e4545861f1efcb8d634b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 204, y: 346}
+  spriteSheetImportData: []
+  asepriteLayers:
+  - layerIndex: 0
+    guid: 165287832
+    name: Skeleton with Big Sword
+    layerFlags: 0
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Skeleton with Big Sword_Frame_0
+      frameIndex: 0
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 5da8dd2e6b392bf4ab7a79b4788a973f
+    - name: Skeleton with Big Sword_Frame_1
+      frameIndex: 1
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: fc4a5af1d9fd6484ab92104114769a88
+    - name: Skeleton with Big Sword_Frame_2
+      frameIndex: 2
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: c12520445bd487947a40b94f4425bd9e
+    - name: Skeleton with Big Sword_Frame_3
+      frameIndex: 3
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: b12dbdb45c0b88543aececa69b31df1c
+    - name: Skeleton with Big Sword_Frame_4
+      frameIndex: 4
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 4bcfe6aef3b75984ca64d9bf74de53f7
+    - name: Skeleton with Big Sword_Frame_5
+      frameIndex: 5
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 4d58620bb549ec747aff3bf0e732cd1d
+    - name: Skeleton with Big Sword_Frame_6
+      frameIndex: 6
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 5bfa289983d0d7347b57348263e781df
+    - name: Skeleton with Big Sword_Frame_7
+      frameIndex: 7
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 7520426d85cb46e42ad07714d07e6cb3
+    - name: Skeleton with Big Sword_Frame_8
+      frameIndex: 8
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 7a359e07c2bb53b4a8b8b6eff97b91e0
+    - name: Skeleton with Big Sword_Frame_9
+      frameIndex: 9
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 0bd1f1539efe4b645b66c1e2fe0be0f4
+    - name: Skeleton with Big Sword_Frame_10
+      frameIndex: 10
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 9ef02cbbc88bbce4388cf64203ea4a51
+    - name: Skeleton with Big Sword_Frame_11
+      frameIndex: 11
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 1fdc8d36d131ae6469401f994c95d927
+    - name: Skeleton with Big Sword_Frame_12
+      frameIndex: 12
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: edce6a811ead53f4087e2e8590318e65
+    - name: Skeleton with Big Sword_Frame_13
+      frameIndex: 13
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 10bb51bc0c7adfc42a2673e1b93f59ee
+    - name: Skeleton with Big Sword_Frame_14
+      frameIndex: 14
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 4f1bdfc39f74ca044b89eaad3a5f7c3b
+    - name: Skeleton with Big Sword_Frame_15
+      frameIndex: 15
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: d8cd4c11dfb065443bd8f5fec0c84094
+    - name: Skeleton with Big Sword_Frame_16
+      frameIndex: 16
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: d45287134e319de4db21f122c735577e
+    - name: Skeleton with Big Sword_Frame_17
+      frameIndex: 17
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 6ecc3155fc4eb0247a07ba514e896055
+    - name: Skeleton with Big Sword_Frame_18
+      frameIndex: 18
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 52b956c4d1ccc684985c381981442bdc
+    - name: Skeleton with Big Sword_Frame_19
+      frameIndex: 19
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: f36bb153d4103754db8db7bb3cf83324
+    - name: Skeleton with Big Sword_Frame_20
+      frameIndex: 20
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 93c26975437504442a512a79a1c26d0c
+    - name: Skeleton with Big Sword_Frame_21
+      frameIndex: 21
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 608813c815179224fb4f0f8029d8ab23
+    - name: Skeleton with Big Sword_Frame_22
+      frameIndex: 22
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: b7d45c6e6103a3a4884ff78a8ff259e0
+    - name: Skeleton with Big Sword_Frame_23
+      frameIndex: 23
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 6471940c1ec8f844aa4c390b3c3aa0ec
+    - name: Skeleton with Big Sword_Frame_24
+      frameIndex: 24
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 49409b378f6c81c48b61fa1bd98a98f0
+    - name: Skeleton with Big Sword_Frame_25
+      frameIndex: 25
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: c016ee32d37361942abb68ff617bacad
+    - name: Skeleton with Big Sword_Frame_26
+      frameIndex: 26
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 0ada1f678cf432e499c90db375c622a5
+    - name: Skeleton with Big Sword_Frame_27
+      frameIndex: 27
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: f927620bfbef17249bde45e4f559cd7c
+    - name: Skeleton with Big Sword_Frame_28
+      frameIndex: 28
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 4d8ccac03b0b06240b670553f96ba24f
+    - name: Skeleton with Big Sword_Frame_29
+      frameIndex: 29
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: e11c7518a9a065c4587a7fd488aea744
+    - name: Skeleton with Big Sword_Frame_30
+      frameIndex: 30
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: a00d538af2c607c4897de5d03d3ac1c3
+    - name: Skeleton with Big Sword_Frame_31
+      frameIndex: 31
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: f6b2f119b795ee54f927e4316d8a6999
+    - name: Skeleton with Big Sword_Frame_32
+      frameIndex: 32
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: d0f5bde27917a2e4ab965774148bc8fc
+    - name: Skeleton with Big Sword_Frame_33
+      frameIndex: 33
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: eb185e51286ea8e40a52c449ac48c8c7
+    - name: Skeleton with Big Sword_Frame_34
+      frameIndex: 34
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 2f5f6ede6100bd7479107899e1a74a73
+    - name: Skeleton with Big Sword_Frame_35
+      frameIndex: 35
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 165b9095727e7b547b060e2117e56e12
+    - name: Skeleton with Big Sword_Frame_36
+      frameIndex: 36
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 9274a606a2f8d8c4aa28102190ccceaa
+    - name: Skeleton with Big Sword_Frame_37
+      frameIndex: 37
+      cellRect:
+        x: 40
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 4ea1075a5401e4545861f1efcb8d634b
+    linkedCells: []
+    parentIndex: -1
+  platformSettings: []
+  secondarySpriteTextures: []
+  spritePackingTag: 
+  canvasSize: {x: 168, y: 96}

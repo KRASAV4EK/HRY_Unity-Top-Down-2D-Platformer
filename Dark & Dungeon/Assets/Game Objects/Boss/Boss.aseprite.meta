@@ -1,0 +1,3636 @@
+fileFormatVersion: 2
+guid: ecfb8609b6906034f948dcb4a1c8f403
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  textureAssetName: 
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: Boss_Frame_0
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 928
+      width: 36
+      height: 60
+    spriteID: beb5b11b64c46824eb2844e01d7f6ac5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 159, y: 912}
+  - name: Boss_Frame_1
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 516
+      width: 36
+      height: 60
+    spriteID: 65afde801fc7f9347b093607ec787de2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 500}
+  - name: Boss_Frame_2
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 584
+      width: 36
+      height: 60
+    spriteID: 1f5b4aee49350824dacdd172d2ad9ae8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 568}
+  - name: Boss_Frame_3
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 652
+      width: 36
+      height: 60
+    spriteID: 4b9f5412cc5af334ca6ba909c69d67e3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 636}
+  - name: Boss_Frame_4
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 720
+      width: 36
+      height: 60
+    spriteID: ffc5eeeb8c2756948947365e14eed3c6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 704}
+  - name: Boss_Frame_5
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 788
+      width: 36
+      height: 60
+    spriteID: 6d7fceda03e2fa845b8db8dc80d5ba05
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 772}
+  - name: Boss_Frame_7
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 678
+      width: 36
+      height: 59
+    spriteID: fe834ea0993fe0a4699d293a8b35c44e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 216, y: 662}
+  - name: Boss_Frame_8
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 856
+      width: 36
+      height: 60
+    spriteID: d7032383964240041bdb112a2472f38b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 840}
+  - name: Boss_Frame_9
+    originalName: 
+    pivot: {x: 0.3333333, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 924
+      width: 36
+      height: 60
+    spriteID: fe1be0ef0d29ce14c965c636a3690752
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 57, y: 908}
+  - name: Boss_Frame_10
+    originalName: 
+    pivot: {x: 0.3055555, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 202
+      width: 36
+      height: 60
+    spriteID: d4c4c8b031d073a4db03dbd5861d5e3d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 214, y: 186}
+  - name: Boss_Frame_11
+    originalName: 
+    pivot: {x: 0.27777782, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 270
+      width: 36
+      height: 60
+    spriteID: f9b5a217f606b5e4a8bc02bdb319fdbd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 213, y: 254}
+  - name: Boss_Frame_12
+    originalName: 
+    pivot: {x: 0.25, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 745
+      width: 36
+      height: 59
+    spriteID: 301765956b7a00a4db217c5cebac4443
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 212, y: 729}
+  - name: Boss_Frame_13
+    originalName: 
+    pivot: {x: 0.29729727, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 796
+      width: 37
+      height: 59
+    spriteID: 9e60c87b29baaef4d97a0f4eb5e1525f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 157, y: 780}
+  - name: Boss_Frame_14
+    originalName: 
+    pivot: {x: 0.34210527, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 448
+      width: 38
+      height: 60
+    spriteID: 993492bd24e2cb448a3f34cf8184988d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 58, y: 432}
+  - name: Boss_Frame_15
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 338
+      width: 36
+      height: 60
+    spriteID: 51d80a2ade924b740b3cbc1a3afeaa00
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 216, y: 322}
+  - name: Boss_Frame_16
+    originalName: 
+    pivot: {x: 0.38888893, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 406
+      width: 36
+      height: 60
+    spriteID: 52bc36d998cba0540860571f9fc2d973
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 217, y: 390}
+  - name: Boss_Frame_17
+    originalName: 
+    pivot: {x: 0.3611111, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 812
+      width: 36
+      height: 59
+    spriteID: 35e2369a9bb7bbe48a70b96dfb817327
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 216, y: 796}
+  - name: Boss_Frame_18
+    originalName: 
+    pivot: {x: 0.45161295, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 538
+      width: 31
+      height: 60
+    spriteID: b796cbb00bd405e4db382eb6f3e58364
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 261, y: 522}
+  - name: Boss_Frame_19
+    originalName: 
+    pivot: {x: 0.516129, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 202
+      width: 31
+      height: 58
+    spriteID: fa37d61fc3d851b4e83ba0065809b054
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 346, y: 186}
+  - name: Boss_Frame_20
+    originalName: 
+    pivot: {x: 0.63157886, y: -0.01754386}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 863
+      width: 38
+      height: 57
+    spriteID: 963ddf412db9ff54fb0d5df574dac8ed
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 170, y: 846}
+  - name: Boss_Frame_22
+    originalName: 
+    pivot: {x: 0.5227273, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 622
+      width: 44
+      height: 57
+    spriteID: 603c9c0ac9f01cc4081143b9c1b6fff2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 114, y: 606}
+  - name: Boss_Frame_23
+    originalName: 
+    pivot: {x: 0.59459466, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 202
+      width: 37
+      height: 58
+    spriteID: ecfc3250b4a5d32469a3ec96f292a9d0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 269, y: 186}
+  - name: Boss_Frame_24
+    originalName: 
+    pivot: {x: 0.5806452, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 804
+      width: 31
+      height: 59
+    spriteID: cf3fd01f2df878e40992b5b94bf87bd7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 265, y: 788}
+  - name: Boss_Frame_25
+    originalName: 
+    pivot: {x: 0.45833325, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 723
+      width: 24
+      height: 60
+    spriteID: ba2c5ea09e286e94f968a47a43a1db5a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 341, y: 707}
+  - name: Boss_Frame_26
+    originalName: 
+    pivot: {x: 0.57692295, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 599
+      width: 26
+      height: 59
+    spriteID: ec58d2357fc261444b5f4debeca43f19
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 345, y: 583}
+  - name: Boss_Frame_27
+    originalName: 
+    pivot: {x: 0.61538464, y: -0.016949153}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 333
+      width: 39
+      height: 59
+    spriteID: d13175144ea2d334bb4990dcbc9fdf0f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 170, y: 316}
+  - name: Boss_Frame_28
+    originalName: 
+    pivot: {x: 0.5227273, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 555
+      width: 44
+      height: 59
+    spriteID: 74b06073794329f42a9364ae612dc282
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 114, y: 539}
+  - name: Boss_Frame_29
+    originalName: 
+    pivot: {x: 0.68750006, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 606
+      width: 32
+      height: 58
+    spriteID: f07d0b96aec38fd449d50ffa8d835d5a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 269, y: 590}
+  - name: Boss_Frame_30
+    originalName: 
+    pivot: {x: 0.56250006, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 471
+      width: 32
+      height: 59
+    spriteID: 56912ccb88becee46accbe1c8a6310a8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 265, y: 455}
+  - name: Boss_Frame_32
+    originalName: 
+    pivot: {x: 0.6129032, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 268
+      width: 31
+      height: 57
+    spriteID: baba863ec33b79a4b87c99b0da586c02
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 349, y: 252}
+  - name: Boss_Frame_33
+    originalName: 
+    pivot: {x: 0.46666673, y: -0.016666668}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 202
+      width: 30
+      height: 60
+    spriteID: 057d4c985b756cf43b18b400260b04ac
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 306, y: 185}
+  - name: Boss_Frame_34
+    originalName: 
+    pivot: {x: 0.4838709, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 402
+      width: 31
+      height: 61
+    spriteID: f5bf525e50148d04bbc28be87e61eb29
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 262, y: 386}
+  - name: Boss_Frame_35
+    originalName: 
+    pivot: {x: 0.46666673, y: -0.033898305}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 270
+      width: 30
+      height: 59
+    spriteID: 1926c2c008d91f94baf92ef9aa4a0c7f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 306, y: 252}
+  - name: Boss_Frame_36
+    originalName: 
+    pivot: {x: 0.46666673, y: -0.033898305}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 337
+      width: 30
+      height: 59
+    spriteID: 7abcd4aa2f01e1f429e1b2123ee3b97e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 306, y: 319}
+  - name: Boss_Frame_37
+    originalName: 
+    pivot: {x: 0.46666673, y: -0.05172414}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 540
+      width: 30
+      height: 58
+    spriteID: be69feb953138a04483e32c2c5f47f6f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 306, y: 521}
+  - name: Boss_Frame_38
+    originalName: 
+    pivot: {x: 0.46666673, y: -0.05172414}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 606
+      width: 30
+      height: 58
+    spriteID: 5d104183910ddb748bb1235e094c00ec
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 306, y: 587}
+  - name: Boss_Frame_39
+    originalName: 
+    pivot: {x: 0.46666673, y: -0.05172414}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 672
+      width: 30
+      height: 58
+    spriteID: a4b0eb0f70001234783b59ae0bacedc8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 306, y: 653}
+  - name: Boss_Frame_40
+    originalName: 
+    pivot: {x: 0.5172413, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 738
+      width: 29
+      height: 60
+    spriteID: ecf083bea460d68409763b2bb285825f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 307, y: 722}
+  - name: Boss_Frame_41
+    originalName: 
+    pivot: {x: 0.5172413, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 806
+      width: 29
+      height: 60
+    spriteID: 1f0bbdfdf29758c47b0f50ca47593620
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 307, y: 790}
+  - name: Boss_Frame_42
+    originalName: 
+    pivot: {x: 0.5172413, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 874
+      width: 29
+      height: 60
+    spriteID: e4f133d74dd13b8428a7a9767dfd3774
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 307, y: 858}
+  - name: Boss_Frame_43
+    originalName: 
+    pivot: {x: 0.5172413, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 942
+      width: 29
+      height: 60
+    spriteID: 0198005ab8329334cbdbfa6c431a6ced
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 307, y: 926}
+  - name: Boss_Frame_44
+    originalName: 
+    pivot: {x: 0.45454538, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 335
+      width: 33
+      height: 59
+    spriteID: 286d25f1d5a357b44a79377bc8b8e0d9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 262, y: 319}
+  - name: Boss_Frame_45
+    originalName: 
+    pivot: {x: 0.4999999, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 404
+      width: 30
+      height: 59
+    spriteID: f61a310bd3379e145b92823af463e5f1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 307, y: 388}
+  - name: Boss_Frame_47
+    originalName: 
+    pivot: {x: 0.5483871, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 871
+      width: 31
+      height: 59
+    spriteID: f32dbe88876f7cc41bdad8f80f71f7a9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 264, y: 855}
+  - name: Boss_Frame_48
+    originalName: 
+    pivot: {x: 0.59374994, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 672
+      width: 32
+      height: 58
+    spriteID: 930eea23b9ce09547a3eeabfedc1d773
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 266, y: 656}
+  - name: Boss_Frame_49
+    originalName: 
+    pivot: {x: 0.7209303, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 530
+      width: 43
+      height: 53
+    spriteID: 7641909e0fd9ccd4cbc14678fb0db90e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 177, y: 514}
+  - name: Boss_Frame_50
+    originalName: 
+    pivot: {x: 0.59374994, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 738
+      width: 32
+      height: 58
+    spriteID: 97c7b4ab460caf44ea3c21edb08a31fc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 266, y: 722}
+  - name: Boss_Frame_52
+    originalName: 
+    pivot: {x: 0.4166666, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 879
+      width: 36
+      height: 59
+    spriteID: 82134c3fd18c258438551815d8ee9e49
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 218, y: 863}
+  - name: Boss_Frame_53
+    originalName: 
+    pivot: {x: 0.804878, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 876
+      width: 41
+      height: 59
+    spriteID: 72af6e12146a91b4685a523def210a8d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 124, y: 860}
+  - name: Boss_Frame_54
+    originalName: 
+    pivot: {x: 0.8333334, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 809
+      width: 42
+      height: 59
+    spriteID: b48600e3b1f7d414f9d5daf7775520cc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 126, y: 793}
+  - name: Boss_Frame_55
+    originalName: 
+    pivot: {x: 0.4444444, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 946
+      width: 36
+      height: 59
+    spriteID: b675daf2afabc404bb078163caf6e763
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 219, y: 930}
+  - name: Boss_Frame_57
+    originalName: 
+    pivot: {x: 0.5454545, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 59
+      y: 666
+      width: 22
+      height: 60
+    spriteID: d51ac536cbd11f34ca017065d16a47bf
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 27, y: 650}
+  - name: Boss_Frame_58
+    originalName: 
+    pivot: {x: 0.55263156, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 379
+      y: 79
+      width: 38
+      height: 49
+    spriteID: f3276f65ad3ad1f4b972083f01b024ac
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 356, y: 63}
+  - name: Boss_Frame_59
+    originalName: 
+    pivot: {x: 0.54347825, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 325
+      y: 79
+      width: 46
+      height: 43
+    spriteID: 95eec47c65f8669429cbee74b4f1584a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 306, y: 63}
+  - name: Boss_Frame_60
+    originalName: 
+    pivot: {x: 0.45098045, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 425
+      y: 79
+      width: 51
+      height: 33
+    spriteID: 25e4eea42c9808d45a17153dfa198936
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 63}
+  - name: Boss_Frame_61
+    originalName: 
+    pivot: {x: 0.4339623, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 484
+      y: 79
+      width: 53
+      height: 27
+    spriteID: e1fa5cb0e04a6614a8ee63a7157742b6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 463, y: 63}
+  - name: Boss_Frame_62
+    originalName: 
+    pivot: {x: 0.36764705, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1001
+      width: 68
+      height: 13
+    spriteID: a92ca7564459a064a9d438cf157ed03d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -15, y: 985}
+  - name: Boss_Frame_64
+    originalName: 
+    pivot: {x: 0.45161295, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 938
+      width: 31
+      height: 59
+    spriteID: a34cfd48292db7e489ec908948e56375
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 261, y: 922}
+  - name: Boss_Frame_65
+    originalName: 
+    pivot: {x: 0.4523809, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 270
+      width: 42
+      height: 55
+    spriteID: a8acedb4632203e4a9d4266cf69c7941
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 165, y: 254}
+  - name: Boss_Frame_67
+    originalName: 
+    pivot: {x: 0.5319149, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 687
+      width: 47
+      height: 53
+    spriteID: 645a5a57eac3c6b43a377db31d35dad7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 116, y: 671}
+  - name: Boss_Frame_68
+    originalName: 
+    pivot: {x: 0.5319149, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 748
+      width: 47
+      height: 53
+    spriteID: e942d417020cdd74fbdd42b32e89455c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 116, y: 732}
+  - name: Boss_Frame_70
+    originalName: 
+    pivot: {x: 0.4523809, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 152
+      y: 137
+      width: 42
+      height: 51
+    spriteID: 1833085fd44ea0945b6e8d11086c8fa4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 127, y: 121}
+  - name: Boss_Frame_71
+    originalName: 
+    pivot: {x: 0.42, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 267
+      y: 79
+      width: 50
+      height: 47
+    spriteID: 13d61d3721bf87a4999b9340766e6031
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 244, y: 63}
+  - name: Boss_Frame_72
+    originalName: 
+    pivot: {x: 0.38775507, y: -0.31034482}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 545
+      y: 79
+      width: 49
+      height: 29
+    spriteID: 4ab5b26e949a39141810b05a04c639bb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 520, y: 54}
+  - name: Boss_Frame_73
+    originalName: 
+    pivot: {x: 0.5142858, y: -0.10000001}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 644
+      y: 79
+      width: 35
+      height: 30
+    spriteID: c55b1b32b94e46642ab9cf61a57a8bd9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 618, y: 60}
+  - name: Boss_Frame_74
+    originalName: 
+    pivot: {x: 0.35483864, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 791
+      width: 31
+      height: 32
+    spriteID: d6f286bb1746a1e47b9a5b578637c9e4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 341, y: 775}
+  - name: Boss_Frame_75
+    originalName: 
+    pivot: {x: 0.3333334, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 907
+      width: 30
+      height: 29
+    spriteID: e07d5f5ef7585a943bd0593dfe17912a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 340, y: 891}
+  - name: Boss_Frame_76
+    originalName: 
+    pivot: {x: 0.39999998, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 944
+      width: 30
+      height: 29
+    spriteID: 559da3e6a43d1414da11dd546efbfd2f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 342, y: 928}
+  - name: Boss_Frame_77
+    originalName: 
+    pivot: {x: 0.37499997, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 687
+      y: 79
+      width: 32
+      height: 31
+    spriteID: 12faec59f302aa349ae06c491c63e9bf
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 655, y: 63}
+  - name: Boss_Frame_78
+    originalName: 
+    pivot: {x: 0.37499997, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 992
+      width: 32
+      height: 24
+    spriteID: d0a6e0a293197544e9ecc0dc1775f284
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 57, y: 976}
+  - name: Boss_Frame_79
+    originalName: 
+    pivot: {x: 0.35483864, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 870
+      width: 31
+      height: 29
+    spriteID: f7e340ab7db185742a85d4f5d19bcb35
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 341, y: 854}
+  - name: Boss_Frame_80
+    originalName: 
+    pivot: {x: 0.38709676, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 831
+      width: 31
+      height: 31
+    spriteID: 83d23fcb8c2d226469ee0f05b02257c4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 342, y: 815}
+  - name: Boss_Frame_81
+    originalName: 
+    pivot: {x: 0.41176474, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 602
+      y: 79
+      width: 34
+      height: 38
+    spriteID: 412a095b782851544a2f8fa2ff580983
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 572, y: 63}
+  - name: Boss_Frame_82
+    originalName: 
+    pivot: {x: 0.6129032, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 666
+      width: 31
+      height: 49
+    spriteID: 6f518252ef2c3a94eacf8ba3c8f34b46
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 349, y: 650}
+  - name: Boss_Frame_83
+    originalName: 
+    pivot: {x: 0.6129032, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 333
+      width: 31
+      height: 57
+    spriteID: 48b4a716bbe6d634f94484eec608180b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 349, y: 317}
+  - name: Boss_Frame_85
+    originalName: 
+    pivot: {x: 0.3243243, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 591
+      width: 37
+      height: 60
+    spriteID: a79f76b38d103d547b280b3422c7b388
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 158, y: 575}
+  - name: Boss_Frame_86
+    originalName: 
+    pivot: {x: 0.34285712, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 374
+      width: 35
+      height: 66
+    spriteID: 1dd35b6dc0c37994cb05c46664834a7a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 57, y: 358}
+  - name: Boss_Frame_87
+    originalName: 
+    pivot: {x: 0.70212764, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 202
+      width: 47
+      height: 63
+    spriteID: f76e00508b4ee5d47a330cba7536640c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 124, y: 186}
+  - name: Boss_Frame_88
+    originalName: 
+    pivot: {x: 0.7592592, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 531
+      width: 54
+      height: 66
+    spriteID: 6ff2e92e7c062c44f8b7c52736ba56d7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1, y: 515}
+  - name: Boss_Frame_89
+    originalName: 
+    pivot: {x: 0.7234043, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 666
+      width: 47
+      height: 71
+    spriteID: fb8d7839f922cb84baa192260dc72439
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -6, y: 650}
+  - name: Boss_Frame_90
+    originalName: 
+    pivot: {x: 0.28750002, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 4
+      width: 80
+      height: 67
+    spriteID: c95246cafd70cde428cb451c7e7a5cc0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 68, y: -12}
+  - name: Boss_Frame_91
+    originalName: 
+    pivot: {x: 0.27536228, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 926
+      y: 4
+      width: 69
+      height: 61
+    spriteID: e3b32545c5863fc408a350e8d95f67c7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 901, y: -12}
+  - name: Boss_Frame_92
+    originalName: 
+    pivot: {x: 0.25000003, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 745
+      width: 56
+      height: 59
+    spriteID: db273de333e67484b9f6cab0a535c927
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -26, y: 729}
+  - name: Boss_Frame_94
+    originalName: 
+    pivot: {x: 0.40540537, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 659
+      width: 37
+      height: 60
+    spriteID: 81ae63fa8c4a47b4a952506b37102308
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 161, y: 643}
+  - name: Boss_Frame_95
+    originalName: 
+    pivot: {x: 0.57500005, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 400
+      width: 40
+      height: 57
+    spriteID: c607dcad7c332184a8e4d1693afe297e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 169, y: 384}
+  - name: Boss_Frame_96
+    originalName: 
+    pivot: {x: 0.39999995, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 465
+      width: 40
+      height: 57
+    spriteID: a35a9a4df67a5494e882ef25c9dc4cc8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 162, y: 449}
+  - name: Boss_Frame_97
+    originalName: 
+    pivot: {x: 0.28235292, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 461
+      y: 4
+      width: 85
+      height: 55
+    spriteID: 0be3d27741cf86948a51fe63db50492b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 441, y: -12}
+  - name: Boss_Frame_98
+    originalName: 
+    pivot: {x: 0.28089887, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 554
+      y: 4
+      width: 89
+      height: 52
+    spriteID: 15858eb34eb1f0940a55402a7e2ddf5f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 535, y: -12}
+  - name: Boss_Frame_99
+    originalName: 
+    pivot: {x: 0.27536228, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 391
+      width: 69
+      height: 53
+    spriteID: 33b906c2bc28511438daa3cd7a32b88e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -21, y: 375}
+  - name: Boss_Frame_100
+    originalName: 
+    pivot: {x: 0.25000003, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 812
+      width: 56
+      height: 59
+    spriteID: fcdba995a5c874b458b14863cf960aff
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -26, y: 796}
+  - name: Boss_Frame_102
+    originalName: 
+    pivot: {x: 0.38461536, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 943
+      width: 39
+      height: 61
+    spriteID: f1d555d83fd4f2c4ba068932a3fe1466
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 106, y: 927}
+  - name: Boss_Frame_103
+    originalName: 
+    pivot: {x: 0.5172413, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 471
+      width: 29
+      height: 61
+    spriteID: 51691273d293ae345bc4f66dbde5e32c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 307, y: 455}
+  - name: Boss_Frame_104
+    originalName: 
+    pivot: {x: 0.5277777, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 474
+      width: 36
+      height: 60
+    spriteID: 8140720e43cd3e748a8a9b55015fd1cf
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 222, y: 458}
+  - name: Boss_Frame_105
+    originalName: 
+    pivot: {x: 0.6326531, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 202
+      width: 49
+      height: 60
+    spriteID: 87bffe6701925c74da1621e355fb3ec5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 177, y: 186}
+  - name: Boss_Frame_106
+    originalName: 
+    pivot: {x: 0.61764705, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 268
+      width: 34
+      height: 59
+    spriteID: 3545f8a5cf1289a4ab6494e33598d2d7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 268, y: 252}
+  - name: Boss_Frame_107
+    originalName: 
+    pivot: {x: 0.28358206, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 605
+      width: 67
+      height: 53
+    spriteID: 90dea6887a946c34b9e5a43b44acedef
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -21, y: 589}
+  - name: Boss_Frame_108
+    originalName: 
+    pivot: {x: 0.27058825, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 741
+      y: 4
+      width: 85
+      height: 51
+    spriteID: c48a364e8c42a4a429210c25b998e8e3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 720, y: -12}
+  - name: Boss_Frame_109
+    originalName: 
+    pivot: {x: 0.23711343, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 267
+      y: 4
+      width: 97
+      height: 51
+    spriteID: cba435615e57bf143aa3e3aab944b932
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 246, y: -12}
+  - name: Boss_Frame_110
+    originalName: 
+    pivot: {x: 0.23170729, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 651
+      y: 4
+      width: 82
+      height: 53
+    spriteID: 8e1bdc76acc17a547a1a7a27c6b7fcc1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 626, y: -12}
+  - name: Boss_Frame_111
+    originalName: 
+    pivot: {x: 0.30434787, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 422
+      width: 46
+      height: 59
+    spriteID: f9f9c06d167108241a7fbed647a480c1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 105, y: 406}
+  - name: Boss_Frame_113
+    originalName: 
+    pivot: {x: 0.48275867, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 398
+      width: 29
+      height: 59
+    spriteID: 8732a741d3756024293ebf431b84b8ba
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 344, y: 382}
+  - name: Boss_Frame_114
+    originalName: 
+    pivot: {x: 0.48275867, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 465
+      width: 29
+      height: 59
+    spriteID: d09bfbc0e3405bb48a77f95a07dbfbb1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 344, y: 449}
+  - name: Boss_Frame_115
+    originalName: 
+    pivot: {x: 0.27142856, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 330
+      width: 70
+      height: 53
+    spriteID: 00f38af916058f54e8d9927efe81e295
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -21, y: 314}
+  - name: Boss_Frame_116
+    originalName: 
+    pivot: {x: 0.27380955, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 834
+      y: 4
+      width: 84
+      height: 51
+    spriteID: c4dfeb3d19cd1ad4f93b70ef57248a38
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 813, y: -12}
+  - name: Boss_Frame_117
+    originalName: 
+    pivot: {x: 0.25974026, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 77
+      height: 77
+    spriteID: 89da53f93a5b4b24aae754b250c14840
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -20, y: -12}
+  - name: Boss_Frame_118
+    originalName: 
+    pivot: {x: 0.6833333, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 167
+      width: 60
+      height: 78
+    spriteID: 00687b8b4ae8f5b4b929f578aea26e87
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1, y: 151}
+  - name: Boss_Frame_119
+    originalName: 
+    pivot: {x: 0.70212764, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 273
+      width: 47
+      height: 63
+    spriteID: 6f13af834507c8f42b5a4f3f0a27b5df
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 124, y: 257}
+  - name: Boss_Frame_120
+    originalName: 
+    pivot: {x: 0.17142856, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 89
+      width: 70
+      height: 70
+    spriteID: 5df0ee2244561bc44980ab0038310177
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -28, y: 73}
+  - name: Boss_Frame_121
+    originalName: 
+    pivot: {x: 0.24691357, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 372
+      y: 4
+      width: 81
+      height: 59
+    spriteID: 731013488fad30b458a689c7f38e7d1a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 348, y: -12}
+  - name: Boss_Frame_122
+    originalName: 
+    pivot: {x: 0.3580247, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 79
+      width: 81
+      height: 50
+    spriteID: d8b8fb0be093d474fbe45aa0dfc3e5bb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 74, y: 63}
+  - name: Boss_Frame_123
+    originalName: 
+    pivot: {x: 0.3064516, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 879
+      width: 62
+      height: 53
+    spriteID: 5b444766fce3351479296dac31143c4e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -21, y: 863}
+  - name: Boss_Frame_124
+    originalName: 
+    pivot: {x: 0.48275867, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 374
+      y: 532
+      width: 29
+      height: 59
+    spriteID: e24d3b5044b71d242b99f22d7adfa4b3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 344, y: 516}
+  - name: Boss_Frame_126
+    originalName: 
+    pivot: {x: 0.37254897, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 452
+      width: 51
+      height: 71
+    spriteID: 075c952d7f986d84988eda1ecac8bb81
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -21, y: 436}
+  - name: Boss_Frame_127
+    originalName: 
+    pivot: {x: 0.4999999, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 288
+      width: 30
+      height: 78
+    spriteID: 23c8d0d62f23ef242872ce4f17337063
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 60, y: 272}
+  - name: Boss_Frame_128
+    originalName: 
+    pivot: {x: 0.55, y: -0.014285715}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 344
+      width: 40
+      height: 70
+    spriteID: e40e0e171fb7e74408b74b13d9afff59
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 113, y: 327}
+  - name: Boss_Frame_129
+    originalName: 
+    pivot: {x: 0.4473684, y: -0.025641028}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 202
+      width: 38
+      height: 78
+    spriteID: 9c075cec8200cf442a69265f798f0004
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 62, y: 184}
+  - name: Boss_Frame_130
+    originalName: 
+    pivot: {x: 0.147541, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 253
+      width: 61
+      height: 69
+    spriteID: d2d5335f2b14017418b5d746ca86be9e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -31, y: 237}
+  - name: Boss_Frame_131
+    originalName: 
+    pivot: {x: 0.29268292, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 177
+      y: 4
+      width: 82
+      height: 61
+    spriteID: b11366aa55749814aadc94fbc877129c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 157, y: -12}
+  - name: Boss_Frame_132
+    originalName: 
+    pivot: {x: 0.3580247, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 178
+      y: 79
+      width: 81
+      height: 50
+    spriteID: cd40b58460e4f7c42ad75348ad4710d4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 163, y: 63}
+  - name: Boss_Frame_133
+    originalName: 
+    pivot: {x: 0.3064516, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 940
+      width: 62
+      height: 53
+    spriteID: 60de1acedd069774980f6d26e1f7030c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -21, y: 924}
+  - name: Boss_Frame_135
+    originalName: 
+    pivot: {x: 0.4166666, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 190
+      y: 727
+      width: 36
+      height: 61
+    spriteID: 1f72dce8913d8414ebdcd47a47a8f7d8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 161, y: 711}
+  - name: Boss_Frame_136
+    originalName: 
+    pivot: {x: 0.4444444, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 542
+      width: 36
+      height: 60
+    spriteID: 4e55d356fa8ae29429efb2da54fffe16
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 219, y: 526}
+  - name: Boss_Frame_137
+    originalName: 
+    pivot: {x: 0.34782606, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 489
+      width: 46
+      height: 58
+    spriteID: 33c66312ed03eeb44a20fcbe9b3a6e72
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 107, y: 473}
+  - name: Boss_Frame_138
+    originalName: 
+    pivot: {x: 0.29090908, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 89
+      y: 137
+      width: 55
+      height: 57
+    spriteID: a08cb09842f32dc44a71837573d737a8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 61, y: 121}
+  - name: Boss_Frame_139
+    originalName: 
+    pivot: {x: 0.4444444, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 247
+      y: 610
+      width: 36
+      height: 60
+    spriteID: 081a6f2c0e8283844ad6ca70c398fdfe
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 219, y: 594}
+  spriteSheetImportData: []
+  asepriteLayers:
+  - layerIndex: 0
+    guid: 1350520637
+    name: Boss
+    layerFlags: 0
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Boss_Frame_0
+      frameIndex: 0
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: beb5b11b64c46824eb2844e01d7f6ac5
+    - name: Boss_Frame_1
+      frameIndex: 1
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 65afde801fc7f9347b093607ec787de2
+    - name: Boss_Frame_2
+      frameIndex: 2
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 1f5b4aee49350824dacdd172d2ad9ae8
+    - name: Boss_Frame_3
+      frameIndex: 3
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 4b9f5412cc5af334ca6ba909c69d67e3
+    - name: Boss_Frame_4
+      frameIndex: 4
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: ffc5eeeb8c2756948947365e14eed3c6
+    - name: Boss_Frame_5
+      frameIndex: 5
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 6d7fceda03e2fa845b8db8dc80d5ba05
+    - name: Boss_Frame_6
+      frameIndex: 6
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: fe834ea0993fe0a4699d293a8b35c44e
+    - name: Boss_Frame_7
+      frameIndex: 7
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d7032383964240041bdb112a2472f38b
+    - name: Boss_Frame_8
+      frameIndex: 8
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: fe1be0ef0d29ce14c965c636a3690752
+    - name: Boss_Frame_9
+      frameIndex: 9
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d4c4c8b031d073a4db03dbd5861d5e3d
+    - name: Boss_Frame_10
+      frameIndex: 10
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f9b5a217f606b5e4a8bc02bdb319fdbd
+    - name: Boss_Frame_11
+      frameIndex: 11
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 301765956b7a00a4db217c5cebac4443
+    - name: Boss_Frame_12
+      frameIndex: 12
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 9e60c87b29baaef4d97a0f4eb5e1525f
+    - name: Boss_Frame_13
+      frameIndex: 13
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 993492bd24e2cb448a3f34cf8184988d
+    - name: Boss_Frame_14
+      frameIndex: 14
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 51d80a2ade924b740b3cbc1a3afeaa00
+    - name: Boss_Frame_15
+      frameIndex: 15
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 52bc36d998cba0540860571f9fc2d973
+    - name: Boss_Frame_16
+      frameIndex: 16
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 35e2369a9bb7bbe48a70b96dfb817327
+    - name: Boss_Frame_17
+      frameIndex: 17
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: b796cbb00bd405e4db382eb6f3e58364
+    - name: Boss_Frame_18
+      frameIndex: 18
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: fa37d61fc3d851b4e83ba0065809b054
+    - name: Boss_Frame_19
+      frameIndex: 19
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 963ddf412db9ff54fb0d5df574dac8ed
+    - name: Boss_Frame_20
+      frameIndex: 20
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 603c9c0ac9f01cc4081143b9c1b6fff2
+    - name: Boss_Frame_21
+      frameIndex: 21
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: ecfc3250b4a5d32469a3ec96f292a9d0
+    - name: Boss_Frame_22
+      frameIndex: 22
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: cf3fd01f2df878e40992b5b94bf87bd7
+    - name: Boss_Frame_23
+      frameIndex: 23
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: ba2c5ea09e286e94f968a47a43a1db5a
+    - name: Boss_Frame_24
+      frameIndex: 24
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: ec58d2357fc261444b5f4debeca43f19
+    - name: Boss_Frame_25
+      frameIndex: 25
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d13175144ea2d334bb4990dcbc9fdf0f
+    - name: Boss_Frame_26
+      frameIndex: 26
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 74b06073794329f42a9364ae612dc282
+    - name: Boss_Frame_27
+      frameIndex: 27
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f07d0b96aec38fd449d50ffa8d835d5a
+    - name: Boss_Frame_28
+      frameIndex: 28
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 56912ccb88becee46accbe1c8a6310a8
+    - name: Boss_Frame_29
+      frameIndex: 29
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: baba863ec33b79a4b87c99b0da586c02
+    - name: Boss_Frame_30
+      frameIndex: 30
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 057d4c985b756cf43b18b400260b04ac
+    - name: Boss_Frame_31
+      frameIndex: 31
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f5bf525e50148d04bbc28be87e61eb29
+    - name: Boss_Frame_32
+      frameIndex: 32
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 1926c2c008d91f94baf92ef9aa4a0c7f
+    - name: Boss_Frame_33
+      frameIndex: 33
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 7abcd4aa2f01e1f429e1b2123ee3b97e
+    - name: Boss_Frame_34
+      frameIndex: 34
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: be69feb953138a04483e32c2c5f47f6f
+    - name: Boss_Frame_35
+      frameIndex: 35
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 5d104183910ddb748bb1235e094c00ec
+    - name: Boss_Frame_36
+      frameIndex: 36
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: a4b0eb0f70001234783b59ae0bacedc8
+    - name: Boss_Frame_37
+      frameIndex: 37
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: ecf083bea460d68409763b2bb285825f
+    - name: Boss_Frame_38
+      frameIndex: 38
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 1f0bbdfdf29758c47b0f50ca47593620
+    - name: Boss_Frame_39
+      frameIndex: 39
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: e4f133d74dd13b8428a7a9767dfd3774
+    - name: Boss_Frame_40
+      frameIndex: 40
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 0198005ab8329334cbdbfa6c431a6ced
+    - name: Boss_Frame_41
+      frameIndex: 41
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 286d25f1d5a357b44a79377bc8b8e0d9
+    - name: Boss_Frame_42
+      frameIndex: 42
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f61a310bd3379e145b92823af463e5f1
+    - name: Boss_Frame_43
+      frameIndex: 43
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f32dbe88876f7cc41bdad8f80f71f7a9
+    - name: Boss_Frame_44
+      frameIndex: 44
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 930eea23b9ce09547a3eeabfedc1d773
+    - name: Boss_Frame_45
+      frameIndex: 45
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 7641909e0fd9ccd4cbc14678fb0db90e
+    - name: Boss_Frame_46
+      frameIndex: 46
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 97c7b4ab460caf44ea3c21edb08a31fc
+    - name: Boss_Frame_47
+      frameIndex: 47
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 82134c3fd18c258438551815d8ee9e49
+    - name: Boss_Frame_48
+      frameIndex: 48
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 72af6e12146a91b4685a523def210a8d
+    - name: Boss_Frame_49
+      frameIndex: 49
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: b48600e3b1f7d414f9d5daf7775520cc
+    - name: Boss_Frame_50
+      frameIndex: 50
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: b675daf2afabc404bb078163caf6e763
+    - name: Boss_Frame_51
+      frameIndex: 51
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 128
+      spriteId: d51ac536cbd11f34ca017065d16a47bf
+    - name: Boss_Frame_52
+      frameIndex: 52
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 128
+      spriteId: f3276f65ad3ad1f4b972083f01b024ac
+    - name: Boss_Frame_53
+      frameIndex: 53
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 128
+      spriteId: 95eec47c65f8669429cbee74b4f1584a
+    - name: Boss_Frame_54
+      frameIndex: 54
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 128
+      spriteId: 25e4eea42c9808d45a17153dfa198936
+    - name: Boss_Frame_55
+      frameIndex: 55
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 128
+      spriteId: e1fa5cb0e04a6614a8ee63a7157742b6
+    - name: Boss_Frame_56
+      frameIndex: 56
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 128
+      spriteId: a92ca7564459a064a9d438cf157ed03d
+    - name: Boss_Frame_57
+      frameIndex: 57
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: a34cfd48292db7e489ec908948e56375
+    - name: Boss_Frame_58
+      frameIndex: 58
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: a8acedb4632203e4a9d4266cf69c7941
+    - name: Boss_Frame_59
+      frameIndex: 59
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 645a5a57eac3c6b43a377db31d35dad7
+    - name: Boss_Frame_60
+      frameIndex: 60
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: e942d417020cdd74fbdd42b32e89455c
+    - name: Boss_Frame_61
+      frameIndex: 61
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 1833085fd44ea0945b6e8d11086c8fa4
+    - name: Boss_Frame_62
+      frameIndex: 62
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 13d61d3721bf87a4999b9340766e6031
+    - name: Boss_Frame_63
+      frameIndex: 63
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 4ab5b26e949a39141810b05a04c639bb
+    - name: Boss_Frame_64
+      frameIndex: 64
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: c55b1b32b94e46642ab9cf61a57a8bd9
+    - name: Boss_Frame_65
+      frameIndex: 65
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d6f286bb1746a1e47b9a5b578637c9e4
+    - name: Boss_Frame_66
+      frameIndex: 66
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: e07d5f5ef7585a943bd0593dfe17912a
+    - name: Boss_Frame_67
+      frameIndex: 67
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 559da3e6a43d1414da11dd546efbfd2f
+    - name: Boss_Frame_68
+      frameIndex: 68
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 12faec59f302aa349ae06c491c63e9bf
+    - name: Boss_Frame_69
+      frameIndex: 69
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d0a6e0a293197544e9ecc0dc1775f284
+    - name: Boss_Frame_70
+      frameIndex: 70
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f7e340ab7db185742a85d4f5d19bcb35
+    - name: Boss_Frame_71
+      frameIndex: 71
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 83d23fcb8c2d226469ee0f05b02257c4
+    - name: Boss_Frame_72
+      frameIndex: 72
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 412a095b782851544a2f8fa2ff580983
+    - name: Boss_Frame_73
+      frameIndex: 73
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 6f518252ef2c3a94eacf8ba3c8f34b46
+    - name: Boss_Frame_74
+      frameIndex: 74
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 48b4a716bbe6d634f94484eec608180b
+    - name: Boss_Frame_75
+      frameIndex: 75
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: a79f76b38d103d547b280b3422c7b388
+    - name: Boss_Frame_76
+      frameIndex: 76
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 1dd35b6dc0c37994cb05c46664834a7a
+    - name: Boss_Frame_77
+      frameIndex: 77
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f76e00508b4ee5d47a330cba7536640c
+    - name: Boss_Frame_78
+      frameIndex: 78
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 6ff2e92e7c062c44f8b7c52736ba56d7
+    - name: Boss_Frame_79
+      frameIndex: 79
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: fb8d7839f922cb84baa192260dc72439
+    - name: Boss_Frame_80
+      frameIndex: 80
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: c95246cafd70cde428cb451c7e7a5cc0
+    - name: Boss_Frame_81
+      frameIndex: 81
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: e3b32545c5863fc408a350e8d95f67c7
+    - name: Boss_Frame_82
+      frameIndex: 82
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: db273de333e67484b9f6cab0a535c927
+    - name: Boss_Frame_83
+      frameIndex: 83
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 81ae63fa8c4a47b4a952506b37102308
+    - name: Boss_Frame_84
+      frameIndex: 84
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: c607dcad7c332184a8e4d1693afe297e
+    - name: Boss_Frame_85
+      frameIndex: 85
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: a35a9a4df67a5494e882ef25c9dc4cc8
+    - name: Boss_Frame_86
+      frameIndex: 86
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 0be3d27741cf86948a51fe63db50492b
+    - name: Boss_Frame_87
+      frameIndex: 87
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 15858eb34eb1f0940a55402a7e2ddf5f
+    - name: Boss_Frame_88
+      frameIndex: 88
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 33b906c2bc28511438daa3cd7a32b88e
+    - name: Boss_Frame_89
+      frameIndex: 89
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: fcdba995a5c874b458b14863cf960aff
+    - name: Boss_Frame_90
+      frameIndex: 90
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f1d555d83fd4f2c4ba068932a3fe1466
+    - name: Boss_Frame_91
+      frameIndex: 91
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 51691273d293ae345bc4f66dbde5e32c
+    - name: Boss_Frame_92
+      frameIndex: 92
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 8140720e43cd3e748a8a9b55015fd1cf
+    - name: Boss_Frame_93
+      frameIndex: 93
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 87bffe6701925c74da1621e355fb3ec5
+    - name: Boss_Frame_94
+      frameIndex: 94
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 3545f8a5cf1289a4ab6494e33598d2d7
+    - name: Boss_Frame_95
+      frameIndex: 95
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 90dea6887a946c34b9e5a43b44acedef
+    - name: Boss_Frame_96
+      frameIndex: 96
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: c48a364e8c42a4a429210c25b998e8e3
+    - name: Boss_Frame_97
+      frameIndex: 97
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: cba435615e57bf143aa3e3aab944b932
+    - name: Boss_Frame_98
+      frameIndex: 98
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 8e1bdc76acc17a547a1a7a27c6b7fcc1
+    - name: Boss_Frame_99
+      frameIndex: 99
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: f9f9c06d167108241a7fbed647a480c1
+    - name: Boss_Frame_100
+      frameIndex: 100
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 8732a741d3756024293ebf431b84b8ba
+    - name: Boss_Frame_101
+      frameIndex: 101
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d09bfbc0e3405bb48a77f95a07dbfbb1
+    - name: Boss_Frame_102
+      frameIndex: 102
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 00f38af916058f54e8d9927efe81e295
+    - name: Boss_Frame_103
+      frameIndex: 103
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: c4dfeb3d19cd1ad4f93b70ef57248a38
+    - name: Boss_Frame_104
+      frameIndex: 104
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 89da53f93a5b4b24aae754b250c14840
+    - name: Boss_Frame_105
+      frameIndex: 105
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 00687b8b4ae8f5b4b929f578aea26e87
+    - name: Boss_Frame_106
+      frameIndex: 106
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 6f13af834507c8f42b5a4f3f0a27b5df
+    - name: Boss_Frame_107
+      frameIndex: 107
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 5df0ee2244561bc44980ab0038310177
+    - name: Boss_Frame_108
+      frameIndex: 108
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 731013488fad30b458a689c7f38e7d1a
+    - name: Boss_Frame_109
+      frameIndex: 109
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d8b8fb0be093d474fbe45aa0dfc3e5bb
+    - name: Boss_Frame_110
+      frameIndex: 110
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 5b444766fce3351479296dac31143c4e
+    - name: Boss_Frame_111
+      frameIndex: 111
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: e24d3b5044b71d242b99f22d7adfa4b3
+    - name: Boss_Frame_112
+      frameIndex: 112
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 075c952d7f986d84988eda1ecac8bb81
+    - name: Boss_Frame_113
+      frameIndex: 113
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 23c8d0d62f23ef242872ce4f17337063
+    - name: Boss_Frame_114
+      frameIndex: 114
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: e40e0e171fb7e74408b74b13d9afff59
+    - name: Boss_Frame_115
+      frameIndex: 115
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 9c075cec8200cf442a69265f798f0004
+    - name: Boss_Frame_116
+      frameIndex: 116
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: d2d5335f2b14017418b5d746ca86be9e
+    - name: Boss_Frame_117
+      frameIndex: 117
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: b11366aa55749814aadc94fbc877129c
+    - name: Boss_Frame_118
+      frameIndex: 118
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: cd40b58460e4f7c42ad75348ad4710d4
+    - name: Boss_Frame_119
+      frameIndex: 119
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 60de1acedd069774980f6d26e1f7030c
+    - name: Boss_Frame_120
+      frameIndex: 120
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 1f72dce8913d8414ebdcd47a47a8f7d8
+    - name: Boss_Frame_121
+      frameIndex: 121
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 4e55d356fa8ae29429efb2da54fffe16
+    - name: Boss_Frame_122
+      frameIndex: 122
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 33c66312ed03eeb44a20fcbe9b3a6e72
+    - name: Boss_Frame_123
+      frameIndex: 123
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: a08cb09842f32dc44a71837573d737a8
+    - name: Boss_Frame_124
+      frameIndex: 124
+      cellRect:
+        x: 40
+        y: -16
+        width: 128
+        height: 96
+      spriteId: 081a6f2c0e8283844ad6ca70c398fdfe
+    linkedCells: []
+    parentIndex: -1
+  platformSettings: []
+  secondarySpriteTextures: []
+  spritePackingTag: 
+  canvasSize: {x: 168, y: 80}

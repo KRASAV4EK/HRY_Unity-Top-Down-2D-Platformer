@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 9f7f6f0cd1f30dc499cb92cc8f5adfd2
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  textureAssetName: 
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: Skeleton with Spear_Frame_0
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 256
+      y: 69
+      width: 76
+      height: 61
+    spriteID: 103490ff5480a3a409b553569cdf53e7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 236, y: 69}
+  - name: Skeleton with Spear_Frame_1
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 340
+      y: 69
+      width: 76
+      height: 61
+    spriteID: b4d641add2d83b942b962b43aac7990e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 320, y: 69}
+  - name: Skeleton with Spear_Frame_2
+    originalName: 
+    pivot: {x: 0.32236844, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 69
+      width: 76
+      height: 62
+    spriteID: 0d8ec349ec6c37647a28d76b4474af9f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -17, y: 69}
+  - name: Skeleton with Spear_Frame_3
+    originalName: 
+    pivot: {x: 0.32236844, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 88
+      y: 69
+      width: 76
+      height: 62
+    spriteID: 834d9197798800443901a2ff1b00d306
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 67, y: 69}
+  - name: Skeleton with Spear_Frame_4
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 424
+      y: 69
+      width: 76
+      height: 61
+    spriteID: 7bf1b762830389041a0236e98698ea0d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 69}
+  - name: Skeleton with Spear_Frame_5
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 139
+      width: 76
+      height: 61
+    spriteID: 23aadb1116bac7f4480e76a28d8d23d8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -16, y: 139}
+  - name: Skeleton with Spear_Frame_6
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 88
+      y: 139
+      width: 76
+      height: 61
+    spriteID: fe1d5f2e0c689fb4f88101926d1b2972
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 68, y: 139}
+  - name: Skeleton with Spear_Frame_7
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 172
+      y: 69
+      width: 76
+      height: 62
+    spriteID: 0120069b37812c746af4def0df6d56e8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 152, y: 69}
+  - name: Skeleton with Spear_Frame_8
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 276
+      width: 76
+      height: 59
+    spriteID: 2f6c4eb8c13d196489ba0ed981b34e07
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -16, y: 276}
+  - name: Skeleton with Spear_Frame_9
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 172
+      y: 139
+      width: 76
+      height: 61
+    spriteID: c1b577d16c4cd254fab74cf89367816c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 152, y: 139}
+  - name: Skeleton with Spear_Frame_10
+    originalName: 
+    pivot: {x: 0.33552635, y: -0.05172414}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 343
+      width: 76
+      height: 58
+    spriteID: 6fad697138ebd384fbbb6999c90ac5da
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -16, y: 340}
+  - name: Skeleton with Spear_Frame_11
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 256
+      y: 139
+      width: 76
+      height: 61
+    spriteID: 5d04910db6ae1dd4e9ab125c3d41d135
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 236, y: 139}
+  - name: Skeleton with Spear_Frame_12
+    originalName: 
+    pivot: {x: 0.32236844, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 88
+      y: 276
+      width: 76
+      height: 59
+    spriteID: 7b0c7b8fa79c9674b9afa6c6c8cb389d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 67, y: 276}
+  - name: Skeleton with Spear_Frame_13
+    originalName: 
+    pivot: {x: 0.36184216, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 208
+      width: 76
+      height: 60
+    spriteID: 61eabc9c9df19ac42aac2d3a02d70d87
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -14, y: 208}
+  - name: Skeleton with Spear_Frame_14
+    originalName: 
+    pivot: {x: 0.37500003, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 172
+      y: 276
+      width: 76
+      height: 59
+    spriteID: 5d0e7238de8ff4249ae1805fc5f2a902
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 155, y: 276}
+  - name: Skeleton with Spear_Frame_15
+    originalName: 
+    pivot: {x: 0.36184216, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 88
+      y: 208
+      width: 76
+      height: 60
+    spriteID: cf1b65fe2fa16764ab617556a553f665
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 70, y: 208}
+  - name: Skeleton with Spear_Frame_16
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 88
+      y: 343
+      width: 76
+      height: 58
+    spriteID: 1580a9f81c39268438e52c5e9f6fa696
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 68, y: 343}
+  - name: Skeleton with Spear_Frame_17
+    originalName: 
+    pivot: {x: 0.33552635, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 424
+      y: 343
+      width: 76
+      height: 46
+    spriteID: 9fe081568b7fa454daa8ccd67de59654
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 343}
+  - name: Skeleton with Spear_Frame_18
+    originalName: 
+    pivot: {x: 0.35256413, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 409
+      width: 78
+      height: 17
+    spriteID: 9e67efd9aba94f44b91b79f126322400
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -14, y: 409}
+  - name: Skeleton with Spear_Frame_19
+    originalName: 
+    pivot: {x: 0.35256413, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 90
+      y: 409
+      width: 78
+      height: 12
+    spriteID: 54a51c892737f2a4da5e80139a56416e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 72, y: 409}
+  - name: Skeleton with Spear_Frame_20
+    originalName: 
+    pivot: {x: 0.46710527, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 340
+      y: 139
+      width: 76
+      height: 61
+    spriteID: 154e34da4b1a0a9499f8c415595b73ca
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 330, y: 139}
+  - name: Skeleton with Spear_Frame_21
+    originalName: 
+    pivot: {x: 0.5460527, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 172
+      y: 208
+      width: 76
+      height: 60
+    spriteID: d46443c8a95edab4a8e29fa5f0bf8968
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 168, y: 208}
+  - name: Skeleton with Spear_Frame_22
+    originalName: 
+    pivot: {x: 0.11666668, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 215
+      y: 4
+      width: 90
+      height: 57
+    spriteID: 7437b6338c288df45a6c3e3109e4125f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 180, y: 4}
+  - name: Skeleton with Spear_Frame_23
+    originalName: 
+    pivot: {x: 0.13125001, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 411
+      y: 4
+      width: 80
+      height: 56
+    spriteID: 0ac179c91884712498d5f6d4854f9d84
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 376, y: 4}
+  - name: Skeleton with Spear_Frame_24
+    originalName: 
+    pivot: {x: 0.15432101, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 344
+      y: 276
+      width: 81
+      height: 55
+    spriteID: 6315d3b830a4a8246a0107b3f29a320c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 311, y: 276}
+  - name: Skeleton with Spear_Frame_25
+    originalName: 
+    pivot: {x: 0.28289473, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 172
+      y: 343
+      width: 76
+      height: 57
+    spriteID: 274a166e9f4b2cc46a717f1ecc187348
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 148, y: 343}
+  - name: Skeleton with Spear_Frame_26
+    originalName: 
+    pivot: {x: 0.46710527, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 424
+      y: 139
+      width: 76
+      height: 61
+    spriteID: dd8dae4d115129344951cfe655cbcd72
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 414, y: 139}
+  - name: Skeleton with Spear_Frame_27
+    originalName: 
+    pivot: {x: 0.5460527, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 256
+      y: 208
+      width: 76
+      height: 60
+    spriteID: 1b76c2a903069b246aed73dfc5ec5c80
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 252, y: 208}
+  - name: Skeleton with Spear_Frame_28
+    originalName: 
+    pivot: {x: 0.11666668, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 313
+      y: 4
+      width: 90
+      height: 57
+    spriteID: df03fc3c41db48141ad0528d238930d2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 278, y: 4}
+  - name: Skeleton with Spear_Frame_29
+    originalName: 
+    pivot: {x: 0.13125001, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 256
+      y: 276
+      width: 80
+      height: 56
+    spriteID: 84747815b76ec8a4fa653e506bc2ec16
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 221, y: 276}
+  - name: Skeleton with Spear_Frame_30
+    originalName: 
+    pivot: {x: 0.5460527, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 340
+      y: 208
+      width: 76
+      height: 60
+    spriteID: 815aa009253309b4ab1592560aa394dd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 336, y: 208}
+  - name: Skeleton with Spear_Frame_31
+    originalName: 
+    pivot: {x: 0.265625, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 111
+      y: 4
+      width: 96
+      height: 57
+    spriteID: e8de2391d68c133488490162e424e129
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 91, y: 4}
+  - name: Skeleton with Spear_Frame_32
+    originalName: 
+    pivot: {x: 0.5592105, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 424
+      y: 208
+      width: 76
+      height: 60
+    spriteID: b293d8ee6af80db45928aaeb3ccae30b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 421, y: 208}
+  - name: Skeleton with Spear_Frame_33
+    originalName: 
+    pivot: {x: 0.29797983, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 99
+      height: 57
+    spriteID: 62654d5a0cea4154786efab6f234fd11
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: -12, y: 4}
+  - name: Skeleton with Spear_Frame_34
+    originalName: 
+    pivot: {x: 0.28289473, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 256
+      y: 343
+      width: 76
+      height: 57
+    spriteID: d791a043ed04ed742b334c21222b4150
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 232, y: 343}
+  - name: Skeleton with Spear_Frame_35
+    originalName: 
+    pivot: {x: 0.28289473, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 340
+      y: 343
+      width: 76
+      height: 56
+    spriteID: e10010f9c18ecbf4aacb27e13f64ff6d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 316, y: 343}
+  spriteSheetImportData: []
+  asepriteLayers:
+  - layerIndex: 0
+    guid: -269726442
+    name: Skeleton with Spear
+    layerFlags: 0
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Skeleton with Spear_Frame_0
+      frameIndex: 0
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 103490ff5480a3a409b553569cdf53e7
+    - name: Skeleton with Spear_Frame_1
+      frameIndex: 1
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: b4d641add2d83b942b962b43aac7990e
+    - name: Skeleton with Spear_Frame_2
+      frameIndex: 2
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 0d8ec349ec6c37647a28d76b4474af9f
+    - name: Skeleton with Spear_Frame_3
+      frameIndex: 3
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 834d9197798800443901a2ff1b00d306
+    - name: Skeleton with Spear_Frame_4
+      frameIndex: 4
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 7bf1b762830389041a0236e98698ea0d
+    - name: Skeleton with Spear_Frame_5
+      frameIndex: 5
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 23aadb1116bac7f4480e76a28d8d23d8
+    - name: Skeleton with Spear_Frame_6
+      frameIndex: 6
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: fe1d5f2e0c689fb4f88101926d1b2972
+    - name: Skeleton with Spear_Frame_7
+      frameIndex: 7
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 0120069b37812c746af4def0df6d56e8
+    - name: Skeleton with Spear_Frame_8
+      frameIndex: 8
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 2f6c4eb8c13d196489ba0ed981b34e07
+    - name: Skeleton with Spear_Frame_9
+      frameIndex: 9
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: c1b577d16c4cd254fab74cf89367816c
+    - name: Skeleton with Spear_Frame_10
+      frameIndex: 10
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 6fad697138ebd384fbbb6999c90ac5da
+    - name: Skeleton with Spear_Frame_11
+      frameIndex: 11
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 5d04910db6ae1dd4e9ab125c3d41d135
+    - name: Skeleton with Spear_Frame_12
+      frameIndex: 12
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 7b0c7b8fa79c9674b9afa6c6c8cb389d
+    - name: Skeleton with Spear_Frame_13
+      frameIndex: 13
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 61eabc9c9df19ac42aac2d3a02d70d87
+    - name: Skeleton with Spear_Frame_14
+      frameIndex: 14
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 5d0e7238de8ff4249ae1805fc5f2a902
+    - name: Skeleton with Spear_Frame_15
+      frameIndex: 15
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: cf1b65fe2fa16764ab617556a553f665
+    - name: Skeleton with Spear_Frame_16
+      frameIndex: 16
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 1580a9f81c39268438e52c5e9f6fa696
+    - name: Skeleton with Spear_Frame_17
+      frameIndex: 17
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 9fe081568b7fa454daa8ccd67de59654
+    - name: Skeleton with Spear_Frame_18
+      frameIndex: 18
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 9e67efd9aba94f44b91b79f126322400
+    - name: Skeleton with Spear_Frame_19
+      frameIndex: 19
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 54a51c892737f2a4da5e80139a56416e
+    - name: Skeleton with Spear_Frame_20
+      frameIndex: 20
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 154e34da4b1a0a9499f8c415595b73ca
+    - name: Skeleton with Spear_Frame_21
+      frameIndex: 21
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: d46443c8a95edab4a8e29fa5f0bf8968
+    - name: Skeleton with Spear_Frame_22
+      frameIndex: 22
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 7437b6338c288df45a6c3e3109e4125f
+    - name: Skeleton with Spear_Frame_23
+      frameIndex: 23
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 0ac179c91884712498d5f6d4854f9d84
+    - name: Skeleton with Spear_Frame_24
+      frameIndex: 24
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 6315d3b830a4a8246a0107b3f29a320c
+    - name: Skeleton with Spear_Frame_25
+      frameIndex: 25
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 274a166e9f4b2cc46a717f1ecc187348
+    - name: Skeleton with Spear_Frame_26
+      frameIndex: 26
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: dd8dae4d115129344951cfe655cbcd72
+    - name: Skeleton with Spear_Frame_27
+      frameIndex: 27
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 1b76c2a903069b246aed73dfc5ec5c80
+    - name: Skeleton with Spear_Frame_28
+      frameIndex: 28
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: df03fc3c41db48141ad0528d238930d2
+    - name: Skeleton with Spear_Frame_29
+      frameIndex: 29
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 84747815b76ec8a4fa653e506bc2ec16
+    - name: Skeleton with Spear_Frame_30
+      frameIndex: 30
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 815aa009253309b4ab1592560aa394dd
+    - name: Skeleton with Spear_Frame_31
+      frameIndex: 31
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: e8de2391d68c133488490162e424e129
+    - name: Skeleton with Spear_Frame_32
+      frameIndex: 32
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: b293d8ee6af80db45928aaeb3ccae30b
+    - name: Skeleton with Spear_Frame_33
+      frameIndex: 33
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: 62654d5a0cea4154786efab6f234fd11
+    - name: Skeleton with Spear_Frame_34
+      frameIndex: 34
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: d791a043ed04ed742b334c21222b4150
+    - name: Skeleton with Spear_Frame_35
+      frameIndex: 35
+      cellRect:
+        x: 39
+        y: 0
+        width: 128
+        height: 96
+      spriteId: e10010f9c18ecbf4aacb27e13f64ff6d
+    linkedCells: []
+    parentIndex: -1
+  platformSettings: []
+  secondarySpriteTextures: []
+  spritePackingTag: 
+  canvasSize: {x: 169, y: 96}
