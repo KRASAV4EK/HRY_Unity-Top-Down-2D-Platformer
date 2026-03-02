@@ -5,10 +5,10 @@
 * **Our team was in top 5 of 13 teams**
 
 ## Screenshots
-![pic](/pics/pic1.png)
-![pic](/pics/pic2.png)
-![pic](/pics/pic3.png)
-![pic](/pics/pic4.png)
+![pic](/media/pics/pic1.png)
+![pic](/media/pics/pic2.png)
+![pic](/media/pics/pic3.png)
+![pic](/media/pics/pic4.png)
 
 ## Built With
 * [Unity](https://unity.com/) 2022.3.10f1
